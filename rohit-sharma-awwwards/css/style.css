@@ -1,0 +1,8 @@
+body{margin:0;background:#050505;color:#fff;font-family:'DM Sans';}
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;}
+.hero-title{font-size:8vw;font-family:'Bebas Neue';color:#c8ff00;}
+.player{width:300px;border-radius:20px;}
+.story{padding:100px;text-align:center;}
+.hscroll-sec{height:100vh;}
+.hscroll-track{display:flex;gap:40px;}
+.hscroll-track img{width:400px;border-radius:20px;}
